@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin/
+
+Sitemap: https://petert0th.github.io/pelyhespeti-honlap/sitemap.xml
